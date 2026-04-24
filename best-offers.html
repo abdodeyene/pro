@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meilleures Offres – ProExcel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="offers">
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">Pro<span>Excel</span></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="best-offers.html" class="active">Meilleures Offres</a>
+      <a href="index.html#about">À Propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap open-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Rechercher…</span>
+      </div>
+      <button class="btn-theme">☀️</button>
+      <button class="btn-lang">عربي</button>
+      <a href="cart.html" class="btn-icon">🛒<span class="cart-count" style="display:none">0</span></a>
+      <a href="login.html" class="btn-login" data-i18n="nav_login">Connexion</a>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Accueil</a>
+  <a href="best-offers.html">Meilleures Offres</a>
+  <a href="index.html#about">À Propos</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Accueil</a>
+      <span>›</span>
+      <span>Meilleures Offres</span>
+    </div>
+    <h1>🏷️ Meilleures Offres</h1>
+    <p>Découvrez toute notre sélection de livres scolaires avec les meilleurs prix</p>
+  </div>
+</div>
+
+<!-- OFFERS LAYOUT -->
+<div class="offers-layout">
+
+  <!-- SIDEBAR FILTERS -->
+  <aside class="sidebar">
+    <div class="sidebar-title">
+      <span>🔧 Filtres</span>
+      <button class="btn-clear" id="clearFilters">Réinitialiser</button>
+    </div>
+
+    <!-- Categories -->
+    <div class="filter-block">
+      <div class="filter-block-title">Catégorie</div>
+      <div class="filter-opts" id="catFilters">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+
+    <!-- Price Range -->
+    <div class="filter-block">
+      <div class="filter-block-title">Prix maximum</div>
+      <div class="range-wrap">
+        <input type="range" class="range-slider" id="priceRange" min="0" max="500" value="500" step="10">
+        <div class="range-vals">
+          <span>0 DH</span>
+          <span id="rangeVal">0 – 500 DH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stock -->
+    <div class="filter-block">
+      <div class="filter-block-title">Disponibilité</div>
+      <div class="filter-opts" id="stockFilters">
+        <label class="f-opt">
+          <input type="checkbox" id="filterInStock" onchange="applyFilters()">
+          En stock uniquement
+        </label>
+        <label class="f-opt">
+          <input type="checkbox" id="filterSale" onchange="applyFilters()">
+          🏷️ En promotion
+        </label>
+      </div>
+    </div>
+  </aside>
+
+  <!-- PRODUCTS GRID -->
+  <div>
+    <div class="offers-content-head">
+      <span class="offers-count" id="offersCount">Chargement…</span>
+      <select class="sort-select" id="sortSelect">
+        <option value="default">Trier par défaut</option>
+        <option value="price-asc">Prix croissant</option>
+        <option value="price-desc">Prix décroissant</option>
+        <option value="rating">Mieux notés</option>
+        <option value="new">Nouveautés</option>
+      </select>
+    </div>
+
+    <!-- Grid injected by JS -->
+    <div class="products-grid" id="offersGrid">
+      <div style="grid-column:1/-1;text-align:center;padding:3rem;color:var(--text2)">Chargement des produits…</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand">
+      <div class="logo">Pro<span>Excel</span></div>
+      <p class="f-desc">Votre librairie scolaire de confiance au Maroc.</p>
+      <div class="f-socials">
+        <a class="s-btn" href="#">f</a>
+        <a class="s-btn" href="#">📷</a>
+        <a class="s-btn" href="#">📱</a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Navigation</h4>
+      <ul class="f-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="best-offers.html">Meilleures Offres</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Catégories</h4>
+      <ul class="f-links">
+        <li><a href="best-offers.html?cat=Mathématiques">Mathématiques</a></li>
+        <li><a href="best-offers.html?cat=Sciences">Sciences</a></li>
+        <li><a href="best-offers.html?cat=Langues">Langues</a></li>
+        <li><a href="best-offers.html?cat=Pack">Packs</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Aide</h4>
+      <ul class="f-links">
+        <li><a href="#">Politique de retour</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <p>© 2026 ProExcel Maktaba. Tous droits réservés.</p>
+    <div class="f-payments">
+      <span class="pay-badge">💳 CMI</span>
+      <span class="pay-badge">🏦 Virement</span>
+      <span class="pay-badge">💵 Cash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-overlay">✕</button>
+  <div class="search-modal">
+    <input class="search-modal-input" id="searchInput" placeholder="Rechercher un livre…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

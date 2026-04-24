@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProExcel – Maktaba | Livres Scolaires & Parascolaires</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">Pro<span>Excel</span></a>
+    <nav>
+      <a href="index.html" class="active">Accueil</a>
+      <a href="best-offers.html">Meilleures Offres</a>
+      <a href="index.html#about">À Propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap open-search" title="Rechercher">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span data-i18n="search_ph">Rechercher…</span>
+      </div>
+      <button class="btn-theme" title="Thème">☀️</button>
+      <button class="btn-lang" title="Langue">عربي</button>
+      <a href="cart.html" class="btn-icon" title="Panier">
+        🛒
+        <span class="cart-count" style="display:none">0</span>
+      </a>
+      <a href="login.html" class="btn-login" data-i18n="nav_login">Connexion</a>
+      <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Accueil</a>
+  <a href="best-offers.html">Meilleures Offres</a>
+  <a href="index.html#about">À Propos</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide">
+      <div class="slide-bg" style="background: radial-gradient(ellipse at 70% 50%, #1a237e 0%, #070b12 65%), url('') center/cover;"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-tag">Rentrée Scolaire 2026</div>
+        <h1 class="slide-title">Tous vos manuels<br><span class="text-gold">en un seul endroit</span></h1>
+        <p class="slide-sub">Découvrez notre sélection complète de livres scolaires pour le primaire, collège et lycée au Maroc.</p>
+        <div class="slide-btns">
+          <button class="btn-primary" onclick="location.href='best-offers.html'">Explorer le catalogue ›</button>
+          <button class="btn-outline" onclick="location.href='index.html#about'">En savoir plus</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="slide-bg" style="background: radial-gradient(ellipse at 30% 60%, #4a0080 0%, #070b12 65%);"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-tag">Offres Spéciales</div>
+        <h1 class="slide-title">Économisez jusqu'à<br><span class="text-gold">30% sur les packs</span></h1>
+        <p class="slide-sub">Achetez vos livres en pack et économisez. Livraison gratuite pour les commandes supérieures à 499 DH.</p>
+        <div class="slide-btns">
+          <button class="btn-primary" onclick="location.href='best-offers.html'">Voir les offres ›</button>
+          <button class="btn-outline" onclick="location.href='product.html?id=11'">Voir les packs</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <div class="slide-bg" style="background: radial-gradient(ellipse at 60% 40%, #1b3a1b 0%, #070b12 65%);"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <div class="slide-tag">Nouveautés 2026</div>
+        <h1 class="slide-title">Les nouveaux<br><span class="text-gold">livres sont arrivés</span></h1>
+        <p class="slide-sub">Informatique, Technologie, Langues… Découvrez les dernières parutions pour préparer votre baccalauréat.</p>
+        <div class="slide-btns">
+          <button class="btn-primary" onclick="location.href='best-offers.html?sort=new'">Voir les nouveautés ›</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Dots -->
+  <div class="slider-dots">
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+
+  <!-- Arrows -->
+  <div class="slider-arrows">
+    <div class="arrow arrow-prev">‹</div>
+    <div class="arrow arrow-next">›</div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-tag">Parcourir</div>
+    <h2 class="section-title">Nos Catégories</h2>
+    <p class="section-sub">Des livres pour tous les niveaux et toutes les matières du système éducatif marocain</p>
+  </div>
+  <div class="categories-grid" id="categoriesGrid"></div>
+</div>
+
+<!-- PROMO BANNER -->
+<div class="promo-wrap">
+  <div class="promo-banner">
+    <div class="promo-text">
+      <div class="section-tag">Offre Limitée</div>
+      <h2>Livraison Gratuite<br>dès <span class="text-gold">499 DH</span></h2>
+      <p>Commandez plus de livres et bénéficiez de la livraison gratuite partout au Maroc!</p>
+    </div>
+    <div class="promo-stats">
+      <div class="p-stat"><div class="p-stat-num">1200+</div><div class="p-stat-label">Titres disponibles</div></div>
+      <div class="p-stat"><div class="p-stat-num">15K+</div><div class="p-stat-label">Clients satisfaits</div></div>
+      <div class="p-stat"><div class="p-stat-num">30%</div><div class="p-stat-label">Économies max</div></div>
+    </div>
+    <button class="btn-primary" onclick="location.href='best-offers.html'">Découvrir les offres ›</button>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-tag">Tendances</div>
+    <h2 class="section-title">Livres en Vedette</h2>
+    <p class="section-sub">Les manuels les plus demandés cette saison</p>
+  </div>
+  <div class="products-grid" id="featGrid"></div>
+</div>
+
+<!-- PROMO PRODUCTS -->
+<div class="section" style="padding-top:0">
+  <div class="section-header">
+    <div class="section-tag">Promotions</div>
+    <h2 class="section-title">Offres Spéciales</h2>
+    <p class="section-sub">Des prix réduits sur une sélection de livres scolaires</p>
+  </div>
+  <div class="products-grid" id="promoGrid"></div>
+  <div style="text-align:center;margin-top:2.5rem">
+    <button class="btn-primary" onclick="location.href='best-offers.html'">Voir toutes les offres ›</button>
+  </div>
+</div>
+
+<!-- ABOUT + HOURS + MAP -->
+<div class="about-wrap" id="about">
+  <div class="about-inner">
+    <!-- About text -->
+    <div class="about-text">
+      <div class="section-tag" style="display:inline-block">Notre Histoire</div>
+      <h2>ProExcel<br><span class="text-gold">Votre Maktaba</span></h2>
+      <p>Depuis plus de 10 ans, ProExcel est la référence en matière de livres scolaires et parascolaires au Maroc. Nous proposons une sélection rigoureuse des meilleurs manuels pour accompagner les élèves du primaire au baccalauréat.</p>
+      <p>Notre équipe de spécialistes choisit chaque titre avec soin pour vous garantir la qualité et la conformité avec les programmes officiels du Ministère de l'Éducation Nationale.</p>
+      <div class="stats-grid">
+        <div class="stat-item"><div class="stat-num">10+</div><div class="stat-label">Années d'expérience</div></div>
+        <div class="stat-item"><div class="stat-num">1200+</div><div class="stat-label">Titres en stock</div></div>
+        <div class="stat-item"><div class="stat-num">15K+</div><div class="stat-label">Clients fidèles</div></div>
+        <div class="stat-item"><div class="stat-num">48h</div><div class="stat-label">Livraison rapide</div></div>
+      </div>
+    </div>
+
+    <!-- Hours -->
+    <div class="hours-card">
+      <div class="hours-head">🕐 Horaires d'Ouverture</div>
+      <ul class="hours-list">
+        <li class="h-item"><span class="h-day">Lundi – Vendredi</span><span class="h-time">08:30 – 19:00</span></li>
+        <li class="h-item"><span class="h-day">Samedi</span><span class="h-time">09:00 – 18:00</span></li>
+        <li class="h-item"><span class="h-day">Dimanche</span><span class="h-time">10:00 – 14:00</span></li>
+        <li class="h-item"><span class="h-day">Jours fériés</span><span class="h-closed">Fermé</span></li>
+      </ul>
+      <div style="margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--border)">
+        <div style="font-size:.78rem;color:var(--text2);margin-bottom:.5rem">📞 Téléphone</div>
+        <div style="font-weight:600;font-size:.9rem">+212 6 12 34 56 78</div>
+        <div style="font-size:.78rem;color:var(--text2);margin-top:.75rem;margin-bottom:.5rem">📧 Email</div>
+        <div style="font-weight:600;font-size:.9rem">contact@proexcel.ma</div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div>
+      <div class="map-box" style="margin-bottom:1rem">
+        <div class="map-pin-anim">
+          <div class="pin">📍</div>
+          <div class="map-address">
+            <strong>ProExcel Maktaba</strong><br>
+            Avenue Mohammed V, Hay Riad<br>
+            Rabat 10000, Maroc
+          </div>
+          <button class="btn-map" onclick="window.open('https://maps.google.com/?q=Rabat+Hay+Riad+Maroc','_blank')">Ouvrir dans Maps</button>
+        </div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1rem;font-size:.82rem;color:var(--text2)">
+        <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.35rem"><span>🚗</span> Parking gratuit disponible</div>
+        <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.35rem"><span>🚌</span> Arrêt de bus à 100m</div>
+        <div style="display:flex;align-items:center;gap:.5rem"><span>🛵</span> Livraison à domicile 24-48h</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand">
+      <div class="logo">Pro<span>Excel</span></div>
+      <p class="f-desc">Votre librairie scolaire de confiance au Maroc. Des livres de qualité pour réussir votre année scolaire.</p>
+      <div class="f-socials">
+        <a class="s-btn" href="#" title="Facebook">f</a>
+        <a class="s-btn" href="#" title="Instagram">📷</a>
+        <a class="s-btn" href="#" title="WhatsApp">📱</a>
+        <a class="s-btn" href="#" title="YouTube">▶</a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Navigation</h4>
+      <ul class="f-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="best-offers.html">Meilleures Offres</a></li>
+        <li><a href="index.html#about">À Propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Catégories</h4>
+      <ul class="f-links">
+        <li><a href="best-offers.html?cat=Mathématiques">Mathématiques</a></li>
+        <li><a href="best-offers.html?cat=Sciences">Sciences</a></li>
+        <li><a href="best-offers.html?cat=Langues">Langues</a></li>
+        <li><a href="best-offers.html?cat=Informatique">Informatique</a></li>
+        <li><a href="best-offers.html?cat=Pack">Packs</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Infos</h4>
+      <ul class="f-links">
+        <li><a href="#">Politique de retour</a></li>
+        <li><a href="#">Conditions d'utilisation</a></li>
+        <li><a href="#">Confidentialité</a></li>
+        <li><a href="#">Livraison & Expédition</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <p>© 2026 ProExcel Maktaba. Tous droits réservés.</p>
+    <div class="f-payments">
+      <span class="pay-badge">💳 CMI</span>
+      <span class="pay-badge">🏦 Virement</span>
+      <span class="pay-badge">💵 Cash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-overlay" title="Fermer">✕</button>
+  <div class="search-modal">
+    <input class="search-modal-input" id="searchInput" placeholder="Rechercher un livre, matière, auteur…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

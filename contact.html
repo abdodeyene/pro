@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – ProExcel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">Pro<span>Excel</span></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="best-offers.html">Meilleures Offres</a>
+      <a href="index.html#about">À Propos</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap open-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Rechercher…</span>
+      </div>
+      <button class="btn-theme">☀️</button>
+      <button class="btn-lang">عربي</button>
+      <a href="cart.html" class="btn-icon">🛒<span class="cart-count" style="display:none">0</span></a>
+      <a href="login.html" class="btn-login" data-i18n="nav_login">Connexion</a>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Accueil</a>
+  <a href="best-offers.html">Meilleures Offres</a>
+  <a href="index.html#about">À Propos</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="breadcrumb-nav">
+      <a href="index.html">Accueil</a>
+      <span>›</span>
+      <span>Contact</span>
+    </div>
+    <h1>📬 Contactez-nous</h1>
+    <p>Notre équipe est disponible pour répondre à toutes vos questions</p>
+  </div>
+</div>
+
+<!-- CONTACT LAYOUT -->
+<div class="contact-layout">
+
+  <!-- Form -->
+  <div class="contact-form-card">
+    <h2>Envoyez-nous<br><span class="text-gold">un message</span></h2>
+    <p class="subtitle">Nous répondrons dans les 24 heures ouvrables</p>
+
+    <form id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Prénom</label>
+          <input class="form-input" type="text" placeholder="Mohammed" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nom</label>
+          <input class="form-input" type="text" placeholder="Alami" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input class="form-input" type="email" placeholder="mohammed@example.com" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Téléphone</label>
+        <input class="form-input" type="tel" placeholder="+212 6 XX XX XX XX">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Sujet</label>
+        <select class="form-input">
+          <option>Commande & Livraison</option>
+          <option>Disponibilité d'un livre</option>
+          <option>Retour & Remboursement</option>
+          <option>Question générale</option>
+          <option>Partenariat</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-input" placeholder="Décrivez votre demande en détail…" required></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:0.9rem">
+        Envoyer le message ›
+      </button>
+    </form>
+  </div>
+
+  <!-- Info Cards -->
+  <div>
+    <div class="info-cards">
+
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Notre Adresse</h4>
+          <p>Avenue Mohammed V, Hay Riad<br>Rabat 10000, Maroc<br>
+          <a href="#" onclick="window.open('https://maps.google.com/?q=Rabat+Hay+Riad+Maroc','_blank');return false;" style="color:var(--gold);font-size:.8rem">📍 Voir sur la carte</a></p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div>
+          <h4>Téléphone & WhatsApp</h4>
+          <p>+212 6 12 34 56 78<br>+212 5 37 XX XX XX<br>
+          <span style="color:var(--text2);font-size:.78rem">Lun–Sam: 08:30–19:00</span></p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📧</div>
+        <div>
+          <h4>Email</h4>
+          <p>contact@proexcel.ma<br>commandes@proexcel.ma<br>
+          <span style="color:var(--text2);font-size:.78rem">Réponse sous 24h ouvrables</span></p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">🕐</div>
+        <div>
+          <h4>Horaires d'Ouverture</h4>
+          <p>
+            Lundi – Vendredi: <strong>08:30 – 19:00</strong><br>
+            Samedi: <strong>09:00 – 18:00</strong><br>
+            Dimanche: <strong>10:00 – 14:00</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">🚚</div>
+        <div>
+          <h4>Livraison</h4>
+          <p>Livraison partout au Maroc en <strong>24-48h</strong><br>
+          Gratuite pour toute commande ≥ <strong>499 DH</strong><br>
+          Frais de port: <strong>25 DH</strong> sinon</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Map placeholder -->
+    <div class="contact-map" style="margin-top:1.5rem">
+      <div style="text-align:center;color:var(--text2)">
+        <div style="font-size:3rem;animation:bounce 2s ease-in-out infinite">📍</div>
+        <div style="font-size:.82rem;margin-top:.5rem;line-height:1.6">
+          <strong style="color:var(--text)">ProExcel Maktaba</strong><br>
+          Avenue Mohammed V, Hay Riad, Rabat
+        </div>
+        <button class="btn-map" style="margin-top:0.75rem" onclick="window.open('https://maps.google.com/?q=Rabat+Hay+Riad+Maroc','_blank')">
+          Ouvrir dans Google Maps
+        </button>
+      </div>
+    </div>
+
+    <!-- Social media -->
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.4rem;margin-top:1.25rem">
+      <h4 style="font-size:.85rem;margin-bottom:1rem;color:var(--gold)">SUIVEZ-NOUS</h4>
+      <div style="display:flex;gap:.75rem">
+        <a class="s-btn" href="#" style="width:44px;height:44px;font-size:1rem;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--border);color:var(--text2);transition:var(--t)" title="Facebook">f</a>
+        <a class="s-btn" href="#" style="width:44px;height:44px;font-size:1rem;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--border);color:var(--text2);transition:var(--t)" title="Instagram">📷</a>
+        <a class="s-btn" href="#" style="width:44px;height:44px;font-size:1rem;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--border);color:var(--text2);transition:var(--t)" title="WhatsApp">📱</a>
+        <a class="s-btn" href="#" style="width:44px;height:44px;font-size:1rem;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--border);color:var(--text2);transition:var(--t)" title="TikTok">🎵</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand">
+      <div class="logo">Pro<span>Excel</span></div>
+      <p class="f-desc">Votre librairie scolaire de confiance au Maroc. Des livres de qualité pour réussir votre année scolaire.</p>
+      <div class="f-socials">
+        <a class="s-btn" href="#">f</a>
+        <a class="s-btn" href="#">📷</a>
+        <a class="s-btn" href="#">📱</a>
+        <a class="s-btn" href="#">▶</a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Navigation</h4>
+      <ul class="f-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="best-offers.html">Meilleures Offres</a></li>
+        <li><a href="index.html#about">À Propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Catégories</h4>
+      <ul class="f-links">
+        <li><a href="best-offers.html?cat=Mathématiques">Mathématiques</a></li>
+        <li><a href="best-offers.html?cat=Sciences">Sciences</a></li>
+        <li><a href="best-offers.html?cat=Langues">Langues</a></li>
+        <li><a href="best-offers.html?cat=Informatique">Informatique</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Infos</h4>
+      <ul class="f-links">
+        <li><a href="#">Politique de retour</a></li>
+        <li><a href="#">Conditions d'utilisation</a></li>
+        <li><a href="#">Confidentialité</a></li>
+        <li><a href="#">Livraison & Expédition</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <p>© 2026 ProExcel Maktaba. Tous droits réservés.</p>
+    <div class="f-payments">
+      <span class="pay-badge">💳 CMI</span>
+      <span class="pay-badge">🏦 Virement</span>
+      <span class="pay-badge">💵 Cash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-overlay">✕</button>
+  <div class="search-modal">
+    <input class="search-modal-input" id="searchInput" placeholder="Rechercher un livre…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

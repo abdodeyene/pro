@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout – ProExcel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">Pro<span>Excel</span></a>
+    <nav>
+      <a href="index.html" data-i18n="nav_home">Accueil</a>
+      <a href="best-offers.html" data-i18n="nav_offers">Meilleures Offres</a>
+      <a href="index.html#about" data-i18n="nav_about">À Propos</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-theme" title="Mode sombre/clair">☀️</button>
+      <button class="btn-lang" title="Langue">عربي</button>
+      <a href="cart.html" class="btn-icon" title="Panier">
+        🛒 <span class="cart-count" style="display:none">0</span>
+      </a>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html" data-i18n="nav_home">Accueil</a>
+  <a href="best-offers.html" data-i18n="nav_offers">Meilleures Offres</a>
+  <a href="index.html#about" data-i18n="nav_about">À Propos</a>
+  <a href="contact.html" data-i18n="nav_contact">Contact</a>
+</nav>
+
+<div class="checkout-page">
+  <div class="checkout-layout">
+
+    <!-- LEFT: Customer Form -->
+    <div>
+      <div class="checkout-form-card">
+        <h1 class="checkout-title" data-i18n="checkout_title">Finaliser la commande</h1>
+        <p class="checkout-subtitle" data-i18n="checkout_sub">Remplissez vos informations pour passer commande</p>
+
+        <form id="checkoutForm">
+          <div class="checkout-section-label" data-i18n="checkout_info">Informations client</div>
+
+          <div class="checkout-field">
+            <label class="checkout-label" data-i18n="checkout_name">Nom complet</label>
+            <input id="co_name" class="checkout-input" type="text" data-i18n="checkout_name_ph" placeholder="Votre nom et prénom" required>
+          </div>
+
+          <div class="checkout-field">
+            <label class="checkout-label" data-i18n="checkout_phone">Téléphone</label>
+            <input id="co_phone" class="checkout-input" type="tel" data-i18n="checkout_phone_ph" placeholder="06 00 00 00 00" required pattern="[0-9+\s]{9,15}">
+          </div>
+
+          <div class="checkout-field">
+            <label class="checkout-label" data-i18n="checkout_address">Adresse complète</label>
+            <input id="co_address" class="checkout-input" type="text" data-i18n="checkout_address_ph" placeholder="Rue, numéro, appartement..." required>
+          </div>
+
+          <div class="checkout-field">
+            <label class="checkout-label" data-i18n="checkout_city">Ville</label>
+            <select id="co_city" class="checkout-select" required>
+              <option value="" disabled selected data-i18n="checkout_city_ph">Sélectionner votre ville</option>
+              <option value="Casablanca">Casablanca</option>
+              <option value="Rabat">Rabat</option>
+              <option value="Fès">Fès</option>
+              <option value="Marrakech">Marrakech</option>
+              <option value="Agadir">Agadir</option>
+              <option value="Tanger">Tanger</option>
+              <option value="Meknès">Meknès</option>
+              <option value="Oujda">Oujda</option>
+              <option value="Kénitra">Kénitra</option>
+              <option value="Tétouan">Tétouan</option>
+              <option value="Salé">Salé</option>
+              <option value="Mohammédia">Mohammédia</option>
+              <option value="El Jadida">El Jadida</option>
+              <option value="Béni Mellal">Béni Mellal</option>
+              <option value="Autre">Autre</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-commander">
+            <span>🛒</span>
+            <span data-i18n="checkout_btn_order">Commander maintenant</span>
+          </button>
+
+          <div class="checkout-secure">
+            🔒 <span data-i18n="checkout_secure">Paiement sécurisé à la livraison</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- RIGHT: Order Summary -->
+    <div>
+      <div class="checkout-summary">
+        <h3 data-i18n="checkout_order">Votre commande</h3>
+        <div id="checkoutProducts"></div>
+        <hr class="checkout-divider">
+        <div class="checkout-sum-line">
+          <span data-i18n="checkout_subtotal">Sous-total</span>
+          <span id="coSubtotal">0 DH</span>
+        </div>
+        <div class="checkout-sum-line">
+          <span data-i18n="checkout_shipping">Livraison</span>
+          <span id="coShipping">25 DH</span>
+        </div>
+        <div class="checkout-sum-line total">
+          <span data-i18n="checkout_total">Total</span>
+          <span id="coTotal">0 DH</span>
+        </div>
+
+        <!-- Accepted payments -->
+        <div style="margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border)">
+          <div style="font-size:0.72rem;color:var(--text2);margin-bottom:0.75rem;text-align:center">
+            Modes de paiement acceptés
+          </div>
+          <div style="display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap">
+            <span style="padding:0.25rem 0.75rem;border-radius:6px;background:var(--bg2);border:1px solid var(--border);font-size:0.72rem;color:var(--text2)">💵 Cash</span>
+            <span style="padding:0.25rem 0.75rem;border-radius:6px;background:var(--bg2);border:1px solid var(--border);font-size:0.72rem;color:var(--text2)">🏦 Virement</span>
+            <span style="padding:0.25rem 0.75rem;border-radius:6px;background:var(--bg2);border:1px solid var(--border);font-size:0.72rem;color:var(--text2)">📱 Cash Plus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-overlay">✕</button>
+  <div class="search-modal">
+    <input class="search-modal-input" id="searchInput" placeholder="Rechercher…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
